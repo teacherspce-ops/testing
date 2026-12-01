@@ -1,4 +1,10 @@
 body{
-    background-color: blue;
+    background-color: red;
+}
+
+h2{
+    font-weight: 900;
+    margin: 20px;
+    padding: 20px;
 }
 
