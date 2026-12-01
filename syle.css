@@ -1,4 +1,13 @@
 body{
     background-color: blue;
 }
-
+h1{
+    color: olive;
+    align-items: center;
+}
+h2{
+    font-size: 30px;
+    color: brown;
+    background-color: purple;
+    border: 1px purple dotted;
+}
