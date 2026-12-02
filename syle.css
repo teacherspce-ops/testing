@@ -10,13 +10,13 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #022deb 0%, #7c05f2 100%);
     overflow: hidden;
     transition: background 0.5s ease;
 }
 
 .card {
-    background: gray;
+    background: rgb(8, 8, 8);
     padding: 40px 30px;
     border-radius: 20px;
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
@@ -66,18 +66,17 @@ button {
 #yesBtn {
     background-color: #28a745;
     color: white;
-    box-shadow: 0 4px 15px rgba(40, 167, 69, 0.4);
+    box-shadow: 0 4px 15px rgba(127, 244, 154, 0.4);
 }
 
 #yesBtn:hover {
     background-color: #218838;
     transform: scale(1.08);
 }
-
 #noBtn {
-    background-color: #dc3545;
+    background-color: #4d0209;
     color: white;
-    box-shadow: 0 4px 15px rgba(220, 53, 69, 0.4);
+    box-shadow: 0 4px 15px rgba(63, 3, 9, 0.4);
     position: relative;
 }
 
