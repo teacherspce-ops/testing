@@ -34,14 +34,14 @@ body {
 }
 
 h1 {
-    color: #333;
+    color: #faf8f8;
     font-size: 22px;
     margin-bottom: 15px;
     line-height: 1.5;
 }
 
 p {
-    color: #666;
+    color: #140d0d;
     font-size: 15px;
     margin-bottom: 30px;
 }
@@ -66,11 +66,11 @@ button {
 #yesBtn {
     background-color: #28a745;
     color: white;
-    box-shadow: 0 4px 15px rgba(127, 244, 154, 0.4);
+    box-shadow: 0 4px 15px rgba(36, 70, 43, 0.4);
 }
 
 #yesBtn:hover {
-    background-color: #218838;
+    background-color: #03270a;
     transform: scale(1.08);
 }
 #noBtn {
